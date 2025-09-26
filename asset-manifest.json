@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/http-requests-react/static/css/main.e6c13ad2.css",
+    "main.js": "/http-requests-react/static/js/main.0b2f6d4f.js",
+    "index.html": "/http-requests-react/index.html",
+    "main.e6c13ad2.css.map": "/http-requests-react/static/css/main.e6c13ad2.css.map",
+    "main.0b2f6d4f.js.map": "/http-requests-react/static/js/main.0b2f6d4f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.0b2f6d4f.js"
+  ]
+}
